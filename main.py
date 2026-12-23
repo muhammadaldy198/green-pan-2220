@@ -1,6 +1,6 @@
 import os
 
-# Challenger: herb-oil fry, pesto is fat, seasoning, and sauce in one.
+# Challenger: cold-pan herb-oil fry; pesto seasons and crisps at once.
 TEXT = (
     "Spread 2 tablespoons pesto in a cold pan, crack one egg on top, "
     "cover 2 minutes: basil-garlic oil crisps the edges, the yolk "
